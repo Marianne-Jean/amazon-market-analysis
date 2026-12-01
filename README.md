@@ -1,2 +1,76 @@
-# amazon-market-analysis
-Étude de marché et analyse concurrentielle sur Amazon : pipeline Data de bout en bout avec Python, SQL, Databricks et Power BI.
+# 📚 Étude de marché et analyse concurrentielle sur Amazon
+
+## 1. Contexte du projet
+
+Ce projet s'inscrit dans le cadre d'une étude de marché préalable à la création d'un livre de jeux destiné aux couples.
+L'objectif est d'exploiter les données des produits disponibles sur Amazon afin de mieux comprendre le marché, d'analyser la concurrence et d'identifier des opportunités de positionnement.
+
+## 2. Objectifs
+
+- Comprendre la structure du marché.
+- Identifier les principales niches.
+- Analyser les prix et les évaluations des produits.
+- Étudier le positionnement des concurrents.
+- Identifier des opportunités commerciales.
+- Construire un tableau de bord d'aide à la décision.
+
+## 3. Technologies utilisées
+
+Outil & Utilisation 
+
+- Python : Collecte, nettoyage et préparation des données
+- Databricks : Stockage et traitement des données
+- SQL : Transformation, agrégation et calcul des KPI
+- Power BI : Visualisation et analyse interactive
+- GitHub : Documentation et partage du projet
+
+## 4. Architecture du projet
+
+Le projet repose sur une architecture Medallion composée de trois couches :
+- Bronze : stockage des données brutes.
+- Silver : nettoyage, filtrage et structuration des données.
+- Gold : agrégation des données et préparation des indicateurs métiers.
+
+## 5. Préparation des données
+
+- Nombre de produits collectés : 876
+- Nombre de produits après nettoyage et déduplication, avant filtrage de pertinence : 415
+- Nombre de produits retenus pour l'analyse : 380
+- Nombre de niches identifiées : 9
+
+## 6. Principaux résultats
+
+Indicateur & Résultat 
+- Nombre de produits analysés : 380
+- Prix moyen : 14,12 €
+- Prix minimum : 0,99 €
+- Prix maximum : 61,98 €
+- Note moyenne : 4,42/5
+- Nombre total d'évaluations : 31 795
+- Nombre de niches : 9
+
+## 7. Tableau de bord Power BI
+
+Le rapport est organisé en trois pages :
+- Vue globale du marché
+- Analyse des niches et des opportunités
+- Analyse concurrentielle
+
+## 8. Limites de l'analyse
+
+- Les données correspondent à un échantillon de produits collectés sur Amazon.
+- Un produit peut appartenir à plusieurs niches.
+- Le nombre d'évaluations constitue un indicateur indirect de popularité et non un volume de ventes.
+- Les prix et les évaluations peuvent évoluer dans le temps.
+
+## 9. État du projet
+
+- [x] Collecte des données
+- [x] Nettoyage et préparation
+- [x] Architecture Medallion
+- [x] Analyse SQL
+- [x] Visualisation Power BI
+- [ ] Publication des scripts
+- [ ] Documentation technique détaillée
+- [ ] Publication des visuels du tableau de bord
+
