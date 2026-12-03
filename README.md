@@ -33,7 +33,7 @@ Le projet repose sur une architecture Medallion composée de trois couches :
 
 ## 5. Préparation des données
 
-- Nombre de produits collectés : 876
+- Nombre d'enregistrements bruts collectés : 876
 - Nombre de produits après nettoyage et déduplication, avant filtrage de pertinence : 415
 - Nombre de produits retenus pour l'analyse : 380
 - Nombre de niches identifiées : 9
@@ -55,8 +55,6 @@ Le rapport est organisé en trois pages :
 - Vue globale du marché
 - Analyse des niches et des opportunités
 - Analyse concurrentielle
-
-Le tableau de bord interactif permet d'explorer le marché des livres de jeux pour couple à travers trois pages d'analyse.
 
 ### 1. Vue d'ensemble du marché
 
