@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ============================================================
+# Configuration specifique au projet Amazon Market Analysis
+# ============================================================
+
+# Informations sensibles
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Donnees sources non redistribuees
+*.csv
+*.json
+*.parquet
+*.xlsx
+*.xls
+
+# Fichiers Power BI
+*.pbix
+*.pbit
+
+# Configuration locale VS Code
+.vscode/
