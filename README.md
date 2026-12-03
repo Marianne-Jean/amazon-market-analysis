@@ -56,6 +56,29 @@ Le rapport est organisé en trois pages :
 - Analyse des niches et des opportunités
 - Analyse concurrentielle
 
+Le tableau de bord interactif permet d'explorer le marché des livres de jeux pour couple à travers trois pages d'analyse.
+
+### 1. Vue d'ensemble du marché
+
+Présentation des principaux KPI, de la répartition des produits par niche et de leur segmentation tarifaire.
+![Vue d'ensemble](Images/01_Vue_ensemble.png)
+
+### 2. Analyse des niches et opportunités
+
+Comparaison des niches selon leur popularité, leur niveau de concurrence et leur positionnement tarifaire.
+![Niches et opportunités](Images/02_Niches_opportunites.png)
+
+### 3. Analyse concurrentielle
+
+Identification des principaux concurrents, analyse des prix et classement des produits selon leur nombre d'évaluations.
+![Analyse concurrentielle](Images/03_Analyse_concurrentielle.png)
+
+### 4. Focus sur la matrice d'opportunité
+
+Visualisation complémentaire permettant de comparer les niches et d'orienter le positionnement du futur produit.
+![Matrice d'opportunité](Images/04_Matrice_d_opportunite.png)
+
+
 ## 8. Limites de l'analyse
 
 - Les données correspondent à un échantillon de produits collectés sur Amazon.
