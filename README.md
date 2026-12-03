@@ -93,9 +93,9 @@ Visualisation complémentaire permettant de comparer les niches et d'orienter le
 - [x] Architecture Medallion
 - [x] Analyse SQL
 - [x] Visualisation Power BI
-- [ ] Publication des scripts
+- [x] Publication des scripts
 - [x] Documentation technique détaillée
-- [ ] Publication des visuels du tableau de bord
+- [x] Publication des visuels du tableau de bord
 
 
 ## Documentation technique
