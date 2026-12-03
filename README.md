@@ -71,6 +71,24 @@ Le rapport est organisé en trois pages :
 - [x] Analyse SQL
 - [x] Visualisation Power BI
 - [ ] Publication des scripts
-- [ ] Documentation technique détaillée
+- [x] Documentation technique détaillée
 - [ ] Publication des visuels du tableau de bord
 
+
+## Documentation technique
+
+La documentation détaillée du pipeline, des dépendances et de l'architecture des données est disponible dans le fichier [Documentation technique](docs/documentation_technique.md).
+Les bibliothèques Python nécessaires sont répertoriées dans le fichier [requirements.txt](requirements.txt).
+
+## Source et disponibilité des données
+
+Les données ont été collectées à partir des résultats de recherche Amazon France via SerpApi.
+La collecte a permis d'obtenir 876 enregistrements bruts, conduisant à un échantillon final de 380 produits uniques après nettoyage et filtrage.
+Les données sources ne sont pas redistribuées publiquement dans l'attente de la vérification des droits applicables. Le dépôt présente le code, la méthodologie et les résultats de l'analyse.
+
+## Reproductibilité
+
+Le projet a été développé dans un environnement Databricks, puis connecté à Power BI.
+Les scripts sont documentés séparément et partagent certaines variables. Leur ordre d'exécution est précisé dans la documentation technique.
+Les scripts séparés n'ont pas encore été testés de bout en bout sous cette forme.
+Les résultats correspondent à une étude ponctuelle du marché et peuvent évoluer lors d'une nouvelle collecte.
